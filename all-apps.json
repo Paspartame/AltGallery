@@ -16,11 +16,11 @@
       "tintColor": "#DF565D",
       "versions": [
         {
-          "version": "mobile-v1.6.1",
-          "date": "2026-12-09T07:47:42Z",
-          "localizedDescription": "## Lyricify Mobile Ver 1.6.1-release\r\n\r\n### 安装说明\r\nLyricify Mobile Android 直接下载 `.apk` 安装即可。\r\nLyricify Mobile iOS 可在下载 `.ipa` 后参考[本教程](https://docs.lyricify.app/lyricify-mobile/ios-ipa-guide/)进行安装。\r\nLyricify Mobile for macOS 直接下载 `macOS.pkg` 安装即可（推荐），或下载 `.macOS.zip` 后，将压缩包中的 `Lyricify Mobile for macOS.app` 拖入 `应用程序` 文件夹。\r\n\r\n### Installation Instructions\r\n\r\nFor **Lyricify Mobile Android**, simply download the `.apk` file and install it.\r\nFor **Lyricify Mobile iOS**, download the `.ipa` file and follow [this guide](https://docs.lyricify.app/en/lyricify-mobile/ios-ipa-guide/) to install it.\r\nFor **Lyricify Mobile for macOS**, simply download and install the `macOS.pkg` package (recommended). Alternatively, download the `.macOS.zip` file, extract it, and drag `Lyricify Mobile for macOS.app` into the `Applications` folder.\r\n\r\n### 更新日志：\r\n1. Android 版 Media Session 支持逐应用开关和歌词延迟设置。\r\n2. Android 版桌面歌词支持长歌词和译文随播放进度横向滚动。\r\n3. Android 版可分别设置横屏和竖屏时是否隐藏状态栏。\r\n4. 修复 iOS 版切换离开 Apple Music 后，Dolby Atmos 歌词延迟未清除的问题。\r\n5. 修复部分旧版 iOS 上使用 Spotify 切歌时可能崩溃的问题。\r\n6. 修复 iOS 版调整歌词延迟时可能崩溃的问题。\r\n7. 调整 Spotify 授权后的跳转，为 Lyricify for iOS 做准备。\r\n8. 修复 iOS 版切换页面后状态栏样式异常的问题。\r\n9. 修复 iPadOS 26 及以上版本中歌词页顶部出现亮条的问题。\r\n10. iOS 版采用 UIScene，改用 iOS 27 SDK 编译，并适配 iPhone Duo。\r\n11. 修复 macOS 版登录 Spotify 时可能崩溃的问题。\r\n12. 修复 macOS 版设备延迟管理器切换“使用默认”时可能崩溃的问题。\r\n13. 修复部分 QQ 音乐歌词的译文错行问题。\r\n\r\n### Change Log:\r\n1. [Add] Per-app toggles and lyrics latency settings for Android Media Session.\r\n2. [Add] Playback-synced horizontal scrolling for long lyrics and translations in Android Desktop Lyrics.\r\n3. [Add] Separate options to hide the Android status bar in portrait and landscape.\r\n4. [Fix] Clear the Dolby Atmos lyrics offset when switching away from Apple Music on iOS.\r\n5. [Fix] A possible crash when switching Spotify tracks on some older iOS versions.\r\n6. [Fix] A possible crash when adjusting lyrics latency on iOS.\r\n7. [Change] Update Spotify authorization redirects in preparation for Lyricify for iOS.\r\n8. [Fix] Incorrect status bar styles when navigating between pages on iOS.\r\n9. [Fix] Remove a bright strip at the top of the lyrics page on iPadOS 26 and later.\r\n10. [Change] Adopt UIScene, build with the iOS 27 SDK, and add iPhone Duo support.\r\n11. [Fix] A crash when signing in to Spotify on macOS.\r\n12. [Fix] A crash when toggling the default latency option in Device Latency Manager on macOS.\r\n13. [Fix] Mismatched translation lines in QQ Music lyrics.",
-          "downloadURL": "https://github.com/WXRIW/Lyricify-App/releases/download/mobile-v1.6.1/LyricifyMobile.v1.6.1-release.ipa",
-          "size": 25726632,
+          "version": "mobile-v1.6.2",
+          "date": "2026-12-14T05:38:50Z",
+          "localizedDescription": "## Lyricify Mobile Ver 1.6.2-release\r\n\r\n### 安装说明\r\nLyricify Mobile Android 直接下载 `.apk` 安装即可。\r\nLyricify Mobile iOS 可在下载 `.ipa` 后参考[本教程](https://docs.lyricify.app/lyricify-mobile/ios-ipa-guide/)进行安装。\r\nLyricify Mobile for macOS 直接下载 `macOS.pkg` 安装即可（推荐），或下载 `.macOS.zip` 后，将压缩包中的 `Lyricify Mobile for macOS.app` 拖入 `应用程序` 文件夹。\r\n\r\n### Installation Instructions\r\n\r\nFor **Lyricify Mobile Android**, simply download the `.apk` file and install it.\r\nFor **Lyricify Mobile iOS**, download the `.ipa` file and follow [this guide](https://docs.lyricify.app/en/lyricify-mobile/ios-ipa-guide/) to install it.\r\nFor **Lyricify Mobile for macOS**, simply download and install the `macOS.pkg` package (recommended). Alternatively, download the `.macOS.zip` file, extract it, and drag `Lyricify Mobile for macOS.app` into the `Applications` folder.\r\n\r\n### 更新日志：\r\n1. 修复 iOS 版 Spotify 登录卡住及重新授权时可能丢失设置的问题。\r\n2. 修复 iOS 版 Apple Music 授权和播放源选择问题。\r\n3. 修复 iOS 版部分对话框和歌词页菜单失效的问题。\r\n\r\n### Change Log:\r\n1. [Fix] Spotify sign-in could stall on iOS, and a failed reauthorization prompt could clear settings.\r\n2. [Fix] Apple Music authorization and playback source selection on iOS.\r\n3. [Fix] Dialogs and lyrics menu actions on iOS.",
+          "downloadURL": "https://github.com/WXRIW/Lyricify-App/releases/download/mobile-v1.6.2/LyricifyMobile.v1.6.2-release.ipa",
+          "size": 25755097,
           "minOSVersion": "12.2"
         }
       ]
@@ -79,6 +79,17 @@
   ],
   "news": [
     {
+      "appID": "com.wxriw.LyricifyMobile",
+      "title": "Lyricify Mobile mobile-v1.6.2 - 14 Dec 2026",
+      "identifier": "Lyricify Mobile-release-mobile-v1.6.2",
+      "caption": "Lyricify Mobile mobile-v1.6.2 is available.",
+      "date": "2026-12-14T05:38:50Z",
+      "tintColor": "#DF565D",
+      "imageURL": "https://raw.githubusercontent.com/Paspartame/AltGallery/master/apps/Lyricify-Mobile/images/news.png",
+      "notify": true,
+      "url": "https://github.com/WXRIW/Lyricify-App/releases/tag/mobile-v1.6.2"
+    },
+    {
       "appID": "io.nekohasekai.swipt",
       "title": "Swipt Nightly 0.1.0 · 13 Dec 2026",
       "identifier": "Swipt Nightly-release-nightly",
@@ -88,17 +99,6 @@
       "imageURL": "https://raw.githubusercontent.com/Paspartame/AltGallery/master/apps/Swipt/images/news.png",
       "notify": true,
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
-    },
-    {
-      "appID": "com.wxriw.LyricifyMobile",
-      "title": "Lyricify Mobile mobile-v1.6.1 - 09 Dec 2026",
-      "identifier": "Lyricify Mobile-release-mobile-v1.6.1",
-      "caption": "Lyricify Mobile mobile-v1.6.1 is available.",
-      "date": "2026-12-09T07:47:42Z",
-      "tintColor": "#DF565D",
-      "imageURL": "https://raw.githubusercontent.com/Paspartame/AltGallery/master/apps/Lyricify-Mobile/images/news.png",
-      "notify": true,
-      "url": "https://github.com/WXRIW/Lyricify-App/releases/tag/mobile-v1.6.1"
     },
     {
       "appID": "com.roamcontrol",
